@@ -2,6 +2,8 @@
 
 A portable starter vault built around a flat structure, minimal metadata, and plain Markdown.
 
+For more details, please read this post: [A Minimalist Obsidian Vault: Flat Structure, Simple Workflow](https://szhoss.blog/posts/a-minimalist-obsidian-vault-flat-structure-simple-workflow/).
+
 ## Structure
 
 ```text
