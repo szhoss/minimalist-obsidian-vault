@@ -1,0 +1,14 @@
+filters:
+  and:
+    - file.inFolder("Notes")
+    - type == "memo"
+views:
+  - type: cards
+    name: View
+    order:
+      - file.name
+      - created date
+      - tags
+    sort:
+      - property: created date
+        direction: DESC

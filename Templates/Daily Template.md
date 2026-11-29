@@ -1,0 +1,4 @@
+---
+type: daily
+created date:
+---

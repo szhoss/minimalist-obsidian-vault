@@ -25,9 +25,9 @@ The included `.obsidian` settings prefill the Templates folder and Daily Notes l
 
 ## Note types
 
-Each template sets one `type` property: `Daily`, `Idea`, `Memo`, `Project`, `Reading`, or `Writing`. A `created` date is included on non-daily templates. These are starting points, not required forms; remove fields or sections that do not help.
+Each template sets one `type` property: `daily`, `idea`, `memo`, `project`, `book-notes`, or `journal`. A `created date` is included on non-daily templates. These are starting points, not required forms; remove fields or sections that do not help.
 
-The Bases in `Bases` are optional table views over `Daily` and `Notes`. Open either file in Obsidian to browse its view.
+The Bases in `Bases` are some views of different types of notes. Open either file in Obsidian to browse its view.
 
 ## Portability and backup
 

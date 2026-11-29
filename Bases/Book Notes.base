@@ -1,0 +1,21 @@
+filters:
+  and:
+    - file.inFolder("Notes")
+    - type == "book-notes"
+views:
+  - type: kanban
+    name: View
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - in-progress
+    order:
+      - file.name
+      - created date
+      - finished date
+      - tags
+    sort:
+      - property: created date
+        direction: DESC
+    image: note.cover

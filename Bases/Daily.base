@@ -1,9 +1,0 @@
-filters:
-  and:
-    - file.inFolder("Daily")
-views:
-  - type: table
-    name: Daily
-    order:
-      - file.name
-      - date
