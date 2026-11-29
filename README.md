@@ -21,7 +21,7 @@ Bases/       Optional views for Daily and Notes
 4. In **Settings → Daily notes**, set the new file location to `Daily` and the date format to `YYYY-MM-DD`. The template is set to `Templates/Daily`.
 5. Create notes in `Notes` and choose a template when it helps. Keep a note in one of the two main folders; use links, properties, or search instead of making more folders by default.
 
-The included `.obsidian` settings prefill the Templates folder and Daily Notes location. Obsidian may prompt to update its settings when you open the vault.
+The included `.obsidian` settings prefill the Templates folder and Daily Notes location. Obsidian may prompt you to update its settings when you open the vault.
 
 ## Note types
 
